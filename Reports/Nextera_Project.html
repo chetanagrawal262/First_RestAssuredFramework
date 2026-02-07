@@ -1,0 +1,3353 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Test ExecutionReport</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">ILM Rest Assured Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Nov 25, 2025 01:40:59 PM</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectTest - createProject</p>
+            <p class="text-sm">
+              <span>1:41:03 PM</span> / <span>00:00:01:088</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectTest - createProject</h5>
+<span class='badge badge-success'>11.25.2025 1:41:03 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:04 PM</span>
+<span class='badge badge-default'>00:00:01:088</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:03 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTCreateProjectValid</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:03 PM</td>
+        <td>
+          <span class='badge white-text grey'>Generated numeric projectNum: 1764078063869</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:03 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 200, Message: 'Project created with Project'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:04 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-0'></div>
+ <script>
+  function jsonTreeCreate0() { 
+   document.getElementById('code-block-json-0').innerHTML = JSONTree.create({
+    "result": {
+        "irthUniqueId": "7556",
+        "message": "Project created with ProjectID 7556"
+    }
+}); 
+  }
+  jsonTreeCreate0();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:04 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:04 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated: Project created with ProjectID 7556</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:04 PM</td>
+        <td>
+          <span class='badge white-text green'>irthUniqueId validated and stored: 7556</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectTest - createProject</p>
+            <p class="text-sm">
+              <span>1:41:04 PM</span> / <span>00:00:00:164</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectTest - createProject</h5>
+<span class='badge badge-success'>11.25.2025 1:41:04 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-default'>00:00:00:164</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:04 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTCreateProjectInvalid_ID</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:04 PM</td>
+        <td>
+          <span class='badge white-text grey'>Generated numeric projectNum: 1764078064950</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:04 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Project does not exist with ProjectID 1234 and ExtProjectID 67567.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-1'></div>
+ <script>
+  function jsonTreeCreate1() { 
+   document.getElementById('code-block-json-1').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:05.0905601Z",
+    "timestamp": "2025-11-25T13:41:05.0905643Z",
+    "referenceId": "4fe8fa69-5079-4c16-b322-56dcb871cdf8",
+    "errors": [
+        "Project does not exist with ProjectID 1234 and ExtProjectID 67567."
+    ]
+}); 
+  }
+  jsonTreeCreate1();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>All expected error messages validated: [Project does not exist with ProjectID 1234 and ExtProjectID 67567.]</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectTest - createProject</p>
+            <p class="text-sm">
+              <span>1:41:05 PM</span> / <span>00:00:00:126</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectTest - createProject</h5>
+<span class='badge badge-success'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-default'>00:00:00:126</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTCreateProjectInvalid_ProjectType</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Generated numeric projectNum: 1764078065113</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Project Type:'xyz' is not a configured value in Irth Land. Please configure the value or adjust this value and retry.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-2'></div>
+ <script>
+  function jsonTreeCreate2() { 
+   document.getElementById('code-block-json-2').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:05.2224693Z",
+    "timestamp": "2025-11-25T13:41:05.2224734Z",
+    "referenceId": "e1e77fcf-0efa-4ad9-a07f-55975b41f7ed",
+    "errors": [
+        "Project Type:'xyz' is not a configured value in Irth Land. Please configure the value or adjust this value and retry."
+    ]
+}); 
+  }
+  jsonTreeCreate2();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>All expected error messages validated: [Project Type:'xyz' is not a configured value in Irth Land. Please configure the value or adjust this value and retry.]</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectTest - createProject</p>
+            <p class="text-sm">
+              <span>1:41:05 PM</span> / <span>00:00:00:112</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectTest - createProject</h5>
+<span class='badge badge-success'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-default'>00:00:00:112</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTCreateProjectInvalid_ProjectArea</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Generated numeric projectNum: 1764078065243</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Project Area:'TestValue' is not a configured value in Irth Land. Please configure the value or adjust this value and retry.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-3'></div>
+ <script>
+  function jsonTreeCreate3() { 
+   document.getElementById('code-block-json-3').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:05.3393723Z",
+    "timestamp": "2025-11-25T13:41:05.3393763Z",
+    "referenceId": "ee196622-39a5-4cad-a5ab-36db08516201",
+    "errors": [
+        "Project Area:'TestValue' is not a configured value in Irth Land. Please configure the value or adjust this value and retry."
+    ]
+}); 
+  }
+  jsonTreeCreate3();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>All expected error messages validated: [Project Area:'TestValue' is not a configured value in Irth Land. Please configure the value or adjust this value and retry.]</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectTest - createProject</p>
+            <p class="text-sm">
+              <span>1:41:05 PM</span> / <span>00:00:00:125</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectTest - createProject</h5>
+<span class='badge badge-success'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-default'>00:00:00:125</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTCreateProjectInvalid_ProjectStatus</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Generated numeric projectNum: 1764078065360</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Project Status:'Value1' is not a configured value in Irth Land. Please configure the value or adjust this value and retry.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-4'></div>
+ <script>
+  function jsonTreeCreate4() { 
+   document.getElementById('code-block-json-4').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:05.4689495Z",
+    "timestamp": "2025-11-25T13:41:05.4689529Z",
+    "referenceId": "eb430ba8-d3f2-47fa-a3a8-ca4db37ae970",
+    "errors": [
+        "Project Status:'Value1' is not a configured value in Irth Land. Please configure the value or adjust this value and retry."
+    ]
+}); 
+  }
+  jsonTreeCreate4();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>All expected error messages validated: [Project Status:'Value1' is not a configured value in Irth Land. Please configure the value or adjust this value and retry.]</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails</p>
+            <p class="text-sm">
+              <span>1:41:05 PM</span> / <span>00:00:00:183</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails</h5>
+<span class='badge badge-success'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-default'>00:00:00:183</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectDeatilsValid</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using dynamic projectId from POST: 7556</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-5'></div>
+ <script>
+  function jsonTreeCreate5() { 
+   document.getElementById('code-block-json-5').innerHTML = JSONTree.create({
+    "success": true,
+    "result": {
+        "projectId": 7556,
+        "projectNum": "1764078063869",
+        "projectName": "Test Project API Automation",
+        "operatingCompId": null,
+        "priStateAbb": null,
+        "priCountyId": null,
+        "projectTypeId": 772,
+        "projectStatusId": 1414,
+        "abbreviation": "API",
+        "areaId": 52398,
+        "projectDesc": null,
+        "projectSizeLow": "12",
+        "projectSizeHigh": "13",
+        "projectSizeAct": "14",
+        "createdById": "geosupport",
+        "createdByTstmp": "2025-11-25T08:41:04.09",
+        "lastUpdtId": "geosupport",
+        "lastUpdtTstmp": "2025-11-25T13:41:04"
+    }
+}); 
+  }
+  jsonTreeCreate5();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>result.projectId validated: 7556</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>result.projectName validated: Test Project API Automation</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>result.abbreviation validated: API</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>result.projectSizeLow validated: 12</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>result.projectSizeHigh validated: 13</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>result.projectSizeAct validated: 14</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails</p>
+            <p class="text-sm">
+              <span>1:41:05 PM</span> / <span>00:00:00:101</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails</h5>
+<span class='badge badge-success'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-default'>00:00:00:101</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectDeatilsInValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using override projectId: 987987987</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-6'></div>
+ <script>
+  function jsonTreeCreate6() { 
+   document.getElementById('code-block-json-6').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate6();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails</p>
+            <p class="text-sm">
+              <span>1:41:05 PM</span> / <span>00:00:00:092</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails</h5>
+<span class='badge badge-success'>11.25.2025 1:41:05 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-default'>00:00:00:092</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectDeatilsInValid2</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:05 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using override projectId: -1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-7'></div>
+ <script>
+  function jsonTreeCreate7() { 
+   document.getElementById('code-block-json-7').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate7();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary</p>
+            <p class="text-sm">
+              <span>1:41:06 PM</span> / <span>00:00:00:231</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary</h5>
+<span class='badge badge-success'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-default'>00:00:00:231</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectSummaryValid</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using dynamic projectId from POST: 7556</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-8'></div>
+ <script>
+  function jsonTreeCreate8() { 
+   document.getElementById('code-block-json-8').innerHTML = JSONTree.create({
+    "result": {
+        "Irth Project ID": "7556",
+        "Project #": "1764078063869",
+        "Project Name": "Test Project API Automation",
+        "Project Type": "WIND",
+        "Project Status": "Operating",
+        "Area": "NEET Project",
+        "Abbreviation": "API",
+        "StatusColor": "#B12D06       ",
+        "ProjectDesc": "",
+        "Plant ID:": ""
+    }
+}); 
+  }
+  jsonTreeCreate8();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>result['Irth Project ID'] validated: 7556</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>result['Project Name'] validated: Test Project API Automation</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text red'>Validation failed: Mismatch at path: result['Project Type'] expected [SOLAR] but found [WIND]</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text red'>Mismatch at path: result['Project Type'] expected [SOLAR] but found [WIND]</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <details>
+    <summary>Click Here To See Exception Logs</summary>
+    [org.testng.Assert.fail(Assert.java:110)<br> org.testng.Assert.failNotEquals(Assert.java:1577)<br> org.testng.Assert.assertEqualsImpl(Assert.java:149)<br> org.testng.Assert.assertEquals(Assert.java:131)<br> org.testng.Assert.assertEquals(Assert.java:655)<br> api.utilities.CommonHelper.assertField(CommonHelper.java:194)<br> api.tests.GET_ProjectSummaryTest.getProjectSummary(GET_ProjectSummaryTest.java:77)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)<br> org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)<br> org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)<br> org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)<br> org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)<br> org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)<br> org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)<br> org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)<br> java.base/java.util.ArrayList.forEach(ArrayList.java:1511)<br> org.testng.TestRunner.privateRun(TestRunner.java:829)<br> org.testng.TestRunner.run(TestRunner.java:602)<br> org.testng.SuiteRunner.runTest(SuiteRunner.java:437)<br> org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)<br> org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)<br> org.testng.SuiteRunner.run(SuiteRunner.java:330)<br> org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)<br> org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)<br> org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)<br> org.testng.TestNG.runSuitesLocally(TestNG.java:1176)<br> org.testng.TestNG.runSuites(TestNG.java:1099)<br> org.testng.TestNG.run(TestNG.java:1067)<br> org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)<br> org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)<br> org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)]
+</details>
+
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary</p>
+            <p class="text-sm">
+              <span>1:41:06 PM</span> / <span>00:00:00:141</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary</h5>
+<span class='badge badge-success'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-default'>00:00:00:141</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectDeatilsInValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using override projectId: 987987987</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-9'></div>
+ <script>
+  function jsonTreeCreate9() { 
+   document.getElementById('code-block-json-9').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate9();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary</p>
+            <p class="text-sm">
+              <span>1:41:06 PM</span> / <span>00:00:00:129</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary</h5>
+<span class='badge badge-success'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-default'>00:00:00:129</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectDeatilsInValid2</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using override projectId: -1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-10'></div>
+ <script>
+  function jsonTreeCreate10() { 
+   document.getElementById('code-block-json-10').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate10();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName</p>
+            <p class="text-sm">
+              <span>1:41:06 PM</span> / <span>00:00:00:109</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName</h5>
+<span class='badge badge-success'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-default'>00:00:00:109</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GetProjectIdByNumberNameValid</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-11'></div>
+ <script>
+  function jsonTreeCreate11() { 
+   document.getElementById('code-block-json-11').innerHTML = JSONTree.create({
+    "success": true,
+    "result": {
+        "project": 5192
+    }
+}); 
+  }
+  jsonTreeCreate11();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>Validated projectId: 5192</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName</p>
+            <p class="text-sm">
+              <span>1:41:06 PM</span> / <span>00:00:00:091</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName</h5>
+<span class='badge badge-success'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-default'>00:00:00:091</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GetProjectIdByNumberNameInValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-12'></div>
+ <script>
+  function jsonTreeCreate12() { 
+   document.getElementById('code-block-json-12').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate12();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName</p>
+            <p class="text-sm">
+              <span>1:41:06 PM</span> / <span>00:00:00:093</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName</h5>
+<span class='badge badge-success'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:06 PM</span>
+<span class='badge badge-default'>00:00:00:093</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GetProjectIdByNumberNameInValid2</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-13'></div>
+ <script>
+  function jsonTreeCreate13() { 
+   document.getElementById('code-block-json-13').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate13();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:06 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="15"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectStateCountyTest - createProjectStateCounty</p>
+            <p class="text-sm">
+              <span>1:41:07 PM</span> / <span>00:00:00:159</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectStateCountyTest - createProjectStateCounty</h5>
+<span class='badge badge-success'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-default'>00:00:00:159</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTCreateProjectStateCountyValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 200, Message: ''</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-14'></div>
+ <script>
+  function jsonTreeCreate14() { 
+   document.getElementById('code-block-json-14').innerHTML = JSONTree.create({
+    "result": {
+        "irthUniqueId": "84843",
+        "message": "Project State and County created with ProjectStateCountyID 84843."
+    }
+}); 
+  }
+  jsonTreeCreate14();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="16"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectAddressTest - createProjectAddress</p>
+            <p class="text-sm">
+              <span>1:41:07 PM</span> / <span>00:00:00:297</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectAddressTest - createProjectAddress</h5>
+<span class='badge badge-success'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-default'>00:00:00:297</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: PostProjectAddressValid</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 200, Message: 'Project Address created with AddressId'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-15'></div>
+ <script>
+  function jsonTreeCreate15() { 
+   document.getElementById('code-block-json-15').innerHTML = JSONTree.create({
+    "result": {
+        "irthUniqueId": "43163",
+        "message": "Project Address created with AddressId 43163."
+    }
+}); 
+  }
+  jsonTreeCreate15();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated: Project Address created with AddressId 43163.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="17"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectAddressTest - createProjectAddress</p>
+            <p class="text-sm">
+              <span>1:41:07 PM</span> / <span>00:00:00:151</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Test Name api.tests.POST_ProjectAddressTest - createProjectAddress</h5>
+<span class='badge badge-success'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-default'>00:00:00:151</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: PostProjectAddressInValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'addressId is required to update the address on Project.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-16'></div>
+ <script>
+  function jsonTreeCreate16() { 
+   document.getElementById('code-block-json-16').innerHTML = JSONTree.create({
+    "result": {
+        "irthUniqueId": "43163",
+        "message": "Project Address updated with AddressId 43163."
+    }
+}); 
+  }
+  jsonTreeCreate16();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text red'>Validation failed: 1 expectation failed.
+Expected status code <400> but was <200>.
+</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text red'>1 expectation failed.
+Expected status code <400> but was <200>.
+</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <details>
+    <summary>Click Here To See Exception Logs</summary>
+    [java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)<br> java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)<br> java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)<br> java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)<br> java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)<br> org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)<br> org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)<br> org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)<br> io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)<br> io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)<br> io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)<br> io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)<br> jdk.internal.reflect.GeneratedMethodAccessor121.invoke(Unknown Source)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)<br> org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)<br> org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)<br> io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)<br> io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)<br> io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)<br> io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)<br> api.tests.POST_ProjectAddressTest.createProjectAddress(POST_ProjectAddressTest.java:69)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)<br> org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)<br> org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)<br> org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)<br> org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)<br> org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)<br> org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)<br> org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)<br> java.base/java.util.ArrayList.forEach(ArrayList.java:1511)<br> org.testng.TestRunner.privateRun(TestRunner.java:829)<br> org.testng.TestRunner.run(TestRunner.java:602)<br> org.testng.SuiteRunner.runTest(SuiteRunner.java:437)<br> org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)<br> org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)<br> org.testng.SuiteRunner.run(SuiteRunner.java:330)<br> org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)<br> org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)<br> org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)<br> org.testng.TestNG.runSuitesLocally(TestNG.java:1176)<br> org.testng.TestNG.runSuites(TestNG.java:1099)<br> org.testng.TestNG.run(TestNG.java:1067)<br> org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)<br> org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)<br> org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)]
+</details>
+
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="18"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectAddressTest - createProjectAddress</p>
+            <p class="text-sm">
+              <span>1:41:07 PM</span> / <span>00:00:00:103</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectAddressTest - createProjectAddress</h5>
+<span class='badge badge-success'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-default'>00:00:00:103</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: PostProjectAddressInValid2</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'State 'test' is not a configured value in Irth Land. Please configure the value or adjust this value and retry.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-17'></div>
+ <script>
+  function jsonTreeCreate17() { 
+   document.getElementById('code-block-json-17').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:07.8649822Z",
+    "timestamp": "2025-11-25T13:41:07.8649853Z",
+    "referenceId": "4b9c0e8a-5fb2-4fe6-a00c-a19a855ab38c",
+    "errors": [
+        "State 'test' is not a configured value in Irth Land. Please configure the value or adjust this value and retry."
+    ]
+}); 
+  }
+  jsonTreeCreate17();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text green'>All expected error messages validated: [State 'test' is not a configured value in Irth Land. Please configure the value or adjust this value and retry.]</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="19"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectAddressTest - getProjectAddress</p>
+            <p class="text-sm">
+              <span>1:41:07 PM</span> / <span>00:00:00:178</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectAddressTest - getProjectAddress</h5>
+<span class='badge badge-success'>11.25.2025 1:41:07 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-default'>00:00:00:178</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectAddressValid</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:07 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using dynamic projectId from POST: 7556</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-18'></div>
+ <script>
+  function jsonTreeCreate18() { 
+   document.getElementById('code-block-json-18').innerHTML = JSONTree.create({
+    "result": {
+        "addressId": 43163,
+        "addressLine1": "A Line 1",
+        "addressLine2": "A Line 2",
+        "addressLine3": "A Line 3",
+        "city": "alaska",
+        "state": "OK",
+        "zipCode": "11222",
+        "poBox": "3456782",
+        "zipCode2": "",
+        "createdById": "geosupport",
+        "createdByTstmp": "2025-11-25T13:41:07.487",
+        "lastUpdtId": "geosupport",
+        "lastUpdBytStamp": "2025-11-25T13:41:07.727"
+    }
+}); 
+  }
+  jsonTreeCreate18();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>result.addressLine1 validated: A Line 1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>result.addressLine2 validated: A Line 2</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>result.addressLine3 validated: A Line 3</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>result.city validated: alaska</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>result.state validated: OK</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>result.zipCode validated: 11222</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>result.poBox validated: 3456782</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="20"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectAddressTest - getProjectAddress</p>
+            <p class="text-sm">
+              <span>1:41:08 PM</span> / <span>00:00:00:127</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectAddressTest - getProjectAddress</h5>
+<span class='badge badge-success'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-default'>00:00:00:127</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectAddressInValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using override projectId: 987987987</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-19'></div>
+ <script>
+  function jsonTreeCreate19() { 
+   document.getElementById('code-block-json-19').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate19();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="21"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectAddressTest - getProjectAddress</p>
+            <p class="text-sm">
+              <span>1:41:08 PM</span> / <span>00:00:00:094</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectAddressTest - getProjectAddress</h5>
+<span class='badge badge-success'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-default'>00:00:00:094</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectAddressInValid2</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using override projectId: -1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-20'></div>
+ <script>
+  function jsonTreeCreate20() { 
+   document.getElementById('code-block-json-20').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate20();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="22"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</p>
+            <p class="text-sm">
+              <span>1:41:08 PM</span> / <span>00:00:00:172</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</h5>
+<span class='badge badge-success'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-default'>00:00:00:172</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProjectMilestoneDateValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 200, Message: 'Project milestone date created with ProjectMilestoneID'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-21'></div>
+ <script>
+  function jsonTreeCreate21() { 
+   document.getElementById('code-block-json-21').innerHTML = JSONTree.create({
+    "result": {
+        "irthUniqueId": "4869",
+        "message": "Project milestone date created with ProjectMilestoneID 4869"
+    }
+}); 
+  }
+  jsonTreeCreate21();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Extracted and stored ProjectMilestoneID: 4869</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>irthUniqueId validated and stored: 4869</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="23"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</p>
+            <p class="text-sm">
+              <span>1:41:08 PM</span> / <span>00:00:00:102</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</h5>
+<span class='badge badge-success'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-default'>00:00:00:102</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProjectMilestoneDateInValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Milestone date 'test1' does not match a configured project milestone date in IrthLand. Please fix and reload data.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-22'></div>
+ <script>
+  function jsonTreeCreate22() { 
+   document.getElementById('code-block-json-22').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:08.6623811Z",
+    "timestamp": "2025-11-25T13:41:08.6623843Z",
+    "referenceId": "3589768f-ae3a-4e15-b4c3-7a8d31c539e9",
+    "errors": [
+        "Milestone date 'test1' does not match a configured project milestone date in IrthLand. Please fix and reload data."
+    ]
+}); 
+  }
+  jsonTreeCreate22();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="24"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</p>
+            <p class="text-sm">
+              <span>1:41:08 PM</span> / <span>00:00:00:102</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</h5>
+<span class='badge badge-success'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-default'>00:00:00:102</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProjectMilestoneDateInValid2</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'milestoneexpectedstartdate only supports datetime. Please adjust the value and retry.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-23'></div>
+ <script>
+  function jsonTreeCreate23() { 
+   document.getElementById('code-block-json-23').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "details": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:08.762943Z",
+    "referencedId": "fe750d74-934c-4312-913a-8101ec1a4102",
+    "errors": [
+        "milestoneexpectedstartdate only supports datetime. Please adjust the value and retry."
+    ]
+}); 
+  }
+  jsonTreeCreate23();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="25"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</p>
+            <p class="text-sm">
+              <span>1:41:08 PM</span> / <span>00:00:00:126</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</h5>
+<span class='badge badge-success'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-default'>00:00:00:126</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProjectMilestoneDateInValid3</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Project milestone date does not exist with ProjectMilestoneID 2345 and ExtProjectMilestoneID 1252.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-24'></div>
+ <script>
+  function jsonTreeCreate24() { 
+   document.getElementById('code-block-json-24').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:08.8907533Z",
+    "timestamp": "2025-11-25T13:41:08.8907569Z",
+    "referenceId": "b9fac181-52c6-4c55-874d-4d26f405942e",
+    "errors": [
+        "Project milestone date does not exist with ProjectMilestoneID 2345 and ExtProjectMilestoneID 1252."
+    ]
+}); 
+  }
+  jsonTreeCreate24();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="26"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</p>
+            <p class="text-sm">
+              <span>1:41:08 PM</span> / <span>00:00:00:109</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate</h5>
+<span class='badge badge-success'>11.25.2025 1:41:08 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-default'>00:00:00:109</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProjectMilestoneDateInValid4</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:08 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Project milestone date does not exist with ProjectMilestoneID 31535.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-25'></div>
+ <script>
+  function jsonTreeCreate25() { 
+   document.getElementById('code-block-json-25').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:09.0065701Z",
+    "timestamp": "2025-11-25T13:41:09.0065775Z",
+    "referenceId": "e0eeed32-425d-4f1c-aae5-4e7b1204c672",
+    "errors": [
+        "Project milestone date does not exist with ProjectMilestoneID 31535."
+    ]
+}); 
+  }
+  jsonTreeCreate25();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="27"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectMilestoneDateTest - getProjectMilestoneDate</p>
+            <p class="text-sm">
+              <span>1:41:09 PM</span> / <span>00:00:00:132</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Test Name api.tests.GET_ProjectMilestoneDateTest - getProjectMilestoneDate</h5>
+<span class='badge badge-success'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-default'>00:00:00:132</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectMilestoneDateValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using dynamic milestoneID from POST: 4869</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-26'></div>
+ <script>
+  function jsonTreeCreate26() { 
+   document.getElementById('code-block-json-26').innerHTML = JSONTree.create({
+    "result": {
+        "projectId": 7556,
+        "milestoneId": 4869,
+        "extMilestoneId": "",
+        "keyDateId": 2,
+        "dateName": "COD (Comm Op Date)",
+        "expectedStartDate": "2025-10-15T00:00:00",
+        "actualStartDate": "2025-10-17T00:00:00",
+        "expectedEndDate": "2025-10-15T00:00:00",
+        "actualEndDate": "2025-10-18T00:00:00",
+        "comment": null,
+        "percentComplete": 80.00,
+        "createdById": "geosupport",
+        "createdByTstmp": "2025-11-25T13:41:08.507",
+        "lastUpdtId": null,
+        "lastUpdtTstmp": null
+    }
+}); 
+  }
+  jsonTreeCreate26();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>result.milestoneId validated: 4869</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>result.dateName validated: COD (Comm Op Date)</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Validated date field: result.expectedStartDate | Expected: 2025-10-15 | Actual: 2025-10-15</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text red'>Validation failed: Mismatch for field: result.expectedEndDate | Expected: 2025-10-16 | Actual: 2025-10-15 expected [true] but found [false]</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text red'>Mismatch for field: result.expectedEndDate | Expected: 2025-10-16 | Actual: 2025-10-15 expected [true] but found [false]</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <details>
+    <summary>Click Here To See Exception Logs</summary>
+    [org.testng.Assert.fail(Assert.java:110)<br> org.testng.Assert.failNotEquals(Assert.java:1577)<br> org.testng.Assert.assertTrue(Assert.java:56)<br> api.tests.GET_ProjectMilestoneDateTest.assertDateField(GET_ProjectMilestoneDateTest.java:122)<br> api.tests.GET_ProjectMilestoneDateTest.getProjectMilestoneDate(GET_ProjectMilestoneDateTest.java:84)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)<br> org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)<br> org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)<br> org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)<br> org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)<br> org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)<br> org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)<br> org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)<br> java.base/java.util.ArrayList.forEach(ArrayList.java:1511)<br> org.testng.TestRunner.privateRun(TestRunner.java:829)<br> org.testng.TestRunner.run(TestRunner.java:602)<br> org.testng.SuiteRunner.runTest(SuiteRunner.java:437)<br> org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)<br> org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)<br> org.testng.SuiteRunner.run(SuiteRunner.java:330)<br> org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)<br> org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)<br> org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)<br> org.testng.TestNG.runSuitesLocally(TestNG.java:1176)<br> org.testng.TestNG.runSuites(TestNG.java:1099)<br> org.testng.TestNG.run(TestNG.java:1067)<br> org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)<br> org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)<br> org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)]
+</details>
+
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="28"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.GET_ProjectMilestoneDateTest - getProjectMilestoneDate</p>
+            <p class="text-sm">
+              <span>1:41:09 PM</span> / <span>00:00:00:081</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.GET_ProjectMilestoneDateTest - getProjectMilestoneDate</h5>
+<span class='badge badge-success'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-default'>00:00:00:081</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: GETProjectMilestoneDateInValid1</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Using override milestoneID from Excel: 87643</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-27'></div>
+ <script>
+  function jsonTreeCreate27() { 
+   document.getElementById('code-block-json-27').innerHTML = JSONTree.create(); 
+  }
+  jsonTreeCreate27();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 204</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="29"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_ProjectContactTest - createProjectContact</p>
+            <p class="text-sm">
+              <span>1:41:09 PM</span> / <span>00:00:00:023</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">Test Name api.tests.POST_ProjectContactTest - createProjectContact</h5>
+<span class='badge badge-success'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-default'>00:00:00:023</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=29</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProjectCreateContact</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 200, Message: 'Project contact created with EntityID'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text red'>Invalid number of path parameters. Expected 0, was 1. Redundant path parameters are: projectId=7556.</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <details>
+    <summary>Click Here To See Exception Logs</summary>
+    [java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)<br> java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)<br> java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)<br> java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)<br> java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)<br> org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)<br> org.codehaus.groovy.reflection.CachedConstructor.doConstructorInvoke(CachedConstructor.java:60)<br> org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrap.callConstructor(ConstructorSite.java:86)<br> org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)<br> io.restassured.internal.RequestSpecificationImpl.assertCorrectNumberOfPathParams(RequestSpecificationImpl.groovy:1277)<br> jdk.internal.reflect.GeneratedMethodAccessor90.invoke(Unknown Source)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)<br> groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)<br> groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1348)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1103)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1009)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:792)<br> io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:176)<br> io.restassured.internal.RequestSpecificationImpl.sendRequest(RequestSpecificationImpl.groovy:1161)<br> io.restassured.internal.RequestSpecificationImpl.this$2$sendRequest(RequestSpecificationImpl.groovy)<br> jdk.internal.reflect.GeneratedMethodAccessor87.invoke(Unknown Source)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)<br> groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)<br> groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1348)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1103)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1009)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:792)<br> io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:166)<br> io.restassured.internal.filter.SendRequestFilter.filter(SendRequestFilter.groovy:30)<br> io.restassured.filter.Filter$filter.call(Unknown Source)<br> org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)<br> io.restassured.filter.Filter$filter$0.call(Unknown Source)<br> io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)<br> io.restassured.filter.time.TimingFilter.filter(TimingFilter.java:56)<br> io.restassured.filter.Filter$filter$0.call(Unknown Source)<br> org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)<br> io.restassured.filter.Filter$filter.call(Unknown Source)<br> io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)<br> io.restassured.filter.FilterContext$next.call(Unknown Source)<br> io.restassured.internal.filter.CsrfFilter.filter(CsrfFilter.groovy:70)<br> io.restassured.filter.Filter$filter.call(Unknown Source)<br> org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)<br> io.restassured.filter.Filter$filter.call(Unknown Source)<br> io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)<br> io.restassured.filter.FilterContext$next.call(Unknown Source)<br> io.restassured.internal.RequestSpecificationImpl.applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy:1704)<br> io.restassured.internal.RequestSpecificationImpl.this$2$applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy)<br> jdk.internal.reflect.GeneratedMethodAccessor76.invoke(Unknown Source)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)<br> groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)<br> groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1348)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1103)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1009)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:792)<br> io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:203)<br> io.restassured.internal.RequestSpecificationImpl.applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy:1710)<br> io.restassured.internal.RequestSpecificationImpl.this$2$applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy)<br> jdk.internal.reflect.GeneratedMethodAccessor75.invoke(Unknown Source)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)<br> groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)<br> groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1348)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1103)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1009)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:792)<br> io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:203)<br> io.restassured.internal.RequestSpecificationImpl.post(RequestSpecificationImpl.groovy:176)<br> io.restassured.internal.RequestSpecificationImpl.post(RequestSpecificationImpl.groovy)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)<br> groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)<br> groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1348)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1103)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1009)<br> groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:792)<br> io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)<br> org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)<br> org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)<br> io.restassured.internal.RequestSpecificationImpl.post(RequestSpecificationImpl.groovy:260)<br> io.restassured.internal.RequestSpecificationImpl.post(RequestSpecificationImpl.groovy)<br> api.endpoints.ProjectEndPoints.PostProjectContact(ProjectEndPoints.java:130)<br> api.tests.POST_ProjectContactTest.createProjectContact(POST_ProjectContactTest.java:57)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)<br> java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)<br> java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)<br> java.base/java.lang.reflect.Method.invoke(Method.java:568)<br> org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)<br> org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)<br> org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)<br> org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)<br> org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)<br> org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)<br> org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)<br> org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)<br> java.base/java.util.ArrayList.forEach(ArrayList.java:1511)<br> org.testng.TestRunner.privateRun(TestRunner.java:829)<br> org.testng.TestRunner.run(TestRunner.java:602)<br> org.testng.SuiteRunner.runTest(SuiteRunner.java:437)<br> org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)<br> org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)<br> org.testng.SuiteRunner.run(SuiteRunner.java:330)<br> org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)<br> org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)<br> org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)<br> org.testng.TestNG.runSuitesLocally(TestNG.java:1176)<br> org.testng.TestNG.runSuites(TestNG.java:1099)<br> org.testng.TestNG.run(TestNG.java:1067)<br> org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)<br> org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)<br> org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)]
+</details>
+
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="30"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_CreatePeriodTest - createPeriod</p>
+            <p class="text-sm">
+              <span>1:41:09 PM</span> / <span>00:00:00:282</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_CreatePeriodTest - createPeriod</h5>
+<span class='badge badge-success'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-default'>00:00:00:282</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=30</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProject_CreatePeriod</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 200, Message: 'Project revenue period created successfully with Id'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-28'></div>
+ <script>
+  function jsonTreeCreate28() { 
+   document.getElementById('code-block-json-28').innerHTML = JSONTree.create({
+    "success": true,
+    "result": {
+        "irthUniqueId": "1",
+        "message": "Project revenue period created successfully with Id 1."
+    }
+}); 
+  }
+  jsonTreeCreate28();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>No PeriodID found in response message.</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>irthUniqueId validated and stored: 1</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="31"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_CreatePeriodTest - createPeriod</p>
+            <p class="text-sm">
+              <span>1:41:09 PM</span> / <span>00:00:00:097</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_CreatePeriodTest - createPeriod</h5>
+<span class='badge badge-success'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-default'>00:00:00:097</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=31</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProject_BlankPeriodStartDate</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'periodstartdate only supports datetime. Please adjust the value and retry.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-29'></div>
+ <script>
+  function jsonTreeCreate29() { 
+   document.getElementById('code-block-json-29').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "details": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:09.7908664Z",
+    "referencedId": "5b3bb5b7-cf02-4d16-b203-d5e236565a5e",
+    "errors": [
+        "periodstartdate only supports datetime. Please adjust the value and retry."
+    ]
+}); 
+  }
+  jsonTreeCreate29();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="32"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_CreatePeriodTest - createPeriod</p>
+            <p class="text-sm">
+              <span>1:41:09 PM</span> / <span>00:00:00:088</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_CreatePeriodTest - createPeriod</h5>
+<span class='badge badge-success'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-default'>00:00:00:088</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=32</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProject_BInvalidDateFormat</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'periodstartdate only supports datetime. Please adjust the value and retry.'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-30'></div>
+ <script>
+  function jsonTreeCreate30() { 
+   document.getElementById('code-block-json-30').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "details": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:09.8808749Z",
+    "referencedId": "a959e168-e794-423b-a8c8-e70346a6a7a6",
+    "errors": [
+        "periodstartdate only supports datetime. Please adjust the value and retry."
+    ]
+}); 
+  }
+  jsonTreeCreate30();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="33"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_CreateRevenueTest - createRevenue</p>
+            <p class="text-sm">
+              <span>1:41:09 PM</span> / <span>00:00:00:198</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_CreateRevenueTest - createRevenue</h5>
+<span class='badge badge-success'>11.25.2025 1:41:09 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:10 PM</span>
+<span class='badge badge-default'>00:00:00:198</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=33</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProject_CreateRevenue</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:09 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 200, Message: 'Project Revenue data saved with ProjectRevenueDataID'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-31'></div>
+ <script>
+  function jsonTreeCreate31() { 
+   document.getElementById('code-block-json-31').innerHTML = JSONTree.create({
+    "result": {
+        "irthUniqueId": "1088",
+        "message": "Project Revenue data saved with ProjectRevenueDataID 1088 on project 7556."
+    }
+}); 
+  }
+  jsonTreeCreate31();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated: Project Revenue data saved with ProjectRevenueDataID 1088 on project 7556.</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="34"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_CreateRevenueTest - createRevenue</p>
+            <p class="text-sm">
+              <span>1:41:10 PM</span> / <span>00:00:00:148</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_CreateRevenueTest - createRevenue</h5>
+<span class='badge badge-success'>11.25.2025 1:41:10 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:10 PM</span>
+<span class='badge badge-default'>00:00:00:148</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=34</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProject_CreateRevenueWithExtRevenueDataID</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 200, Message: 'Project Revenue Data created with ExtProjectRevenueDataID'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-32'></div>
+ <script>
+  function jsonTreeCreate32() { 
+   document.getElementById('code-block-json-32').innerHTML = JSONTree.create({
+    "result": {
+        "irthUniqueId": "1089",
+        "message": "Project Revenue Data created with ExtProjectRevenueDataID AUTO_1764078070147 and associated to project 7556."
+    }
+}); 
+  }
+  jsonTreeCreate32();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 200</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated: Project Revenue Data created with ExtProjectRevenueDataID AUTO_1764078070147 and associated to project 7556.</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="35"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_CreateRevenueTest - createRevenue</p>
+            <p class="text-sm">
+              <span>1:41:10 PM</span> / <span>00:00:00:122</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_CreateRevenueTest - createRevenue</h5>
+<span class='badge badge-success'>11.25.2025 1:41:10 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:10 PM</span>
+<span class='badge badge-default'>00:00:00:122</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=35</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProject_CreateRevenueWithRevenueDataID</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Project Revenue Data does not exist with ProjectRevenueDataID'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-33'></div>
+ <script>
+  function jsonTreeCreate33() { 
+   document.getElementById('code-block-json-33').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:10.4072553Z",
+    "timestamp": "2025-11-25T13:41:10.4072586Z",
+    "referenceId": "83c63f12-c421-4e5e-ac6a-f303d966f13f",
+    "errors": [
+        "Project Revenue Data does not exist with ProjectRevenueDataID 70295 and ExtProjectRevenueDataID AUTO_1764078070295."
+    ]
+}); 
+  }
+  jsonTreeCreate33();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="36"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Test Name api.tests.POST_CreateRevenueTest - createRevenue</p>
+            <p class="text-sm">
+              <span>1:41:10 PM</span> / <span>00:00:00:107</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Test Name api.tests.POST_CreateRevenueTest - createRevenue</h5>
+<span class='badge badge-success'>11.25.2025 1:41:10 PM</span>
+<span class='badge badge-danger'>11.25.2025 1:41:10 PM</span>
+<span class='badge badge-default'>00:00:00:107</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=36</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text grey'>Scenario: POSTProject_CreateRevenueWithRevenueDataID</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text grey'>Expected Status: 400, Message: 'Project Revenue Data does not exist with ProjectRevenueDataID'</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+           <div class='json-tree' id='code-block-json-34'></div>
+ <script>
+  function jsonTreeCreate34() { 
+   document.getElementById('code-block-json-34').innerHTML = JSONTree.create({
+    "title": "Bad Request",
+    "detail": "One or more validation errors occurred.",
+    "timestamp": "2025-11-25T13:41:10.5139234Z",
+    "timestamp": "2025-11-25T13:41:10.5139271Z",
+    "referenceId": "bec618d4-c1e3-46fc-b34d-da2eaf06f334",
+    "errors": [
+        "Project Revenue Data does not exist with ProjectRevenueDataID 70419."
+    ]
+}); 
+  }
+  jsonTreeCreate34();
+ </script>
+
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Status code validated: 400</span>
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>1:41:10 PM</td>
+        <td>
+          <span class='badge white-text green'>Message validated successfully.</span>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Nov 25, 2025 01:40:59 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Nov 25, 2025 01:41:10 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>32</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>4</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='88%'>
+<b>32</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='11%'><b>4</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='39%'><b>78</b> events passed</small></div>
+<div>
+<small data-tooltip='5%'><b>11</b> events failed,
+<b data-tooltip='%'>110</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Test Name api.tests.POST_ProjectTest - createProject":1.088,"Test Name api.tests.POST_ProjectTest - createProject":0.164,"Test Name api.tests.POST_ProjectTest - createProject":0.126,"Test Name api.tests.POST_ProjectTest - createProject":0.112,"Test Name api.tests.POST_ProjectTest - createProject":0.125,"Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails":0.183,"Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails":0.101,"Test Name api.tests.GET_ProjectDetailsTest - getProjectDetails":0.092,"Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary":0.231,"Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary":0.141,"Test Name api.tests.GET_ProjectSummaryTest - getProjectSummary":0.129,"Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName":0.109,"Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName":0.091,"Test Name api.tests.GET_ProjectIdByNumberNameTest - getProjectIdByNumberAndName":0.093,"Test Name api.tests.POST_ProjectStateCountyTest - createProjectStateCounty":0.159,"Test Name api.tests.POST_ProjectAddressTest - createProjectAddress":0.297,"Test Name api.tests.POST_ProjectAddressTest - createProjectAddress":0.151,"Test Name api.tests.POST_ProjectAddressTest - createProjectAddress":0.103,"Test Name api.tests.GET_ProjectAddressTest - getProjectAddress":0.178,"Test Name api.tests.GET_ProjectAddressTest - getProjectAddress":0.127,"Test Name api.tests.GET_ProjectAddressTest - getProjectAddress":0.094,"Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate":0.172,"Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate":0.102,"Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate":0.102,"Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate":0.126,"Test Name api.tests.POST_ProjectMilestoneDateTest - createProjectMilestoneDate":0.109,"Test Name api.tests.GET_ProjectMilestoneDateTest - getProjectMilestoneDate":0.132,"Test Name api.tests.GET_ProjectMilestoneDateTest - getProjectMilestoneDate":0.081,"Test Name api.tests.POST_ProjectContactTest - createProjectContact":0.023,"Test Name api.tests.POST_CreatePeriodTest - createPeriod":0.282,"Test Name api.tests.POST_CreatePeriodTest - createPeriod":0.097,"Test Name api.tests.POST_CreatePeriodTest - createPeriod":0.088,"Test Name api.tests.POST_CreateRevenueTest - createRevenue":0.198,"Test Name api.tests.POST_CreateRevenueTest - createRevenue":0.148,"Test Name api.tests.POST_CreateRevenueTest - createRevenue":0.122,"Test Name api.tests.POST_CreateRevenueTest - createRevenue":0.107
+};
+</script>
+<div class="row">
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 32,
+failParent: 4,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 78,
+failEvents: 11,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 110
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c05cd28cde1617b9d0c05a831daff6cb97fd9fd5/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>
